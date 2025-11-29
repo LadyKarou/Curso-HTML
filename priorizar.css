@@ -1,0 +1,17 @@
+.texto-azul {
+    color: blue;
+}
+
+.texto-morado {
+    color: blueviolet;
+}
+
+/*Tiene prioridad el ultimo color*/
+
+a {
+    text-decoration: purple wavy underline;
+}
+
+.sin-subrayado {
+    text-decoration: none;
+}

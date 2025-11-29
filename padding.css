@@ -1,0 +1,14 @@
+div {
+    background-color: blue;
+}
+
+img {
+    /* padding: 15px 20px 50px 100px; */
+    padding: 50px;
+    background-color: yellow;
+    border-color: rgb(168, 44, 75);
+    border-width: 5px;
+    border-style: solid;
+    margin: 20px;
+
+}

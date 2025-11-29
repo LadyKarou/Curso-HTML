@@ -1,0 +1,158 @@
+/* h2 {
+    color: blueviolet;
+}
+
+h3 {
+    color: green;
+}
+
+p {
+    color: rgb(9, 13, 63);
+} */
+
+/***************************************************/
+/*Selector unirversal*/
+/* * { 
+    color: purple;
+} */
+
+/***************************************************/
+/*Selector de clase*/
+/* .lista-de-gatos {
+    color: chocolate;
+} */
+
+/***************************************************/
+/*Selector de tipo*/
+/* h2 {
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 30px;
+}
+*/
+/* p,
+ul,
+ol {
+    font-size: 25px;
+} */
+/* h2 {
+    font-family: "Roboto", sans-serif;
+    ;
+}
+
+a {
+    font-family: "Gemunu Libre", sans-serif;
+
+} */
+
+/*Imagenes*/
+
+/* img {
+    width: 200px;
+} */
+
+/* .imagen-de-gatos {
+    width: 300px;
+    border-width: 10px;
+    border-color: blueviolet;
+    border-style: double;
+    border-style: solid dashed dotted double;
+} */
+
+/* .bordes-redondeados {
+    border-radius: 50%;
+}
+
+div {
+    background-color: bisque;
+}
+
+#titulo-app-gatos {
+    color: blue;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#gato-naranja {
+    border-radius: 50%;
+    border-width: 5px;
+    border-color: blueviolet;
+    border-style: solid;
+} */
+
+/* img[alt] {
+    border-radius: 50%;
+}
+
+[type="radio"] {
+    margin: 5px;
+}
+
+[type="checkbox"] {
+    margin: 10px;
+}
+
+a[href="https://www.freecodecamp.org/espanol/"] {
+    color: green;
+    text-decoration: none;
+    font-weight: bold;
+} */
+
+/* body {
+    background-color: rgb(0, 0, 0);
+    color: white;
+} */
+
+/*HEXADECIMAL CODE*/
+/*digitos de 0-9 - A-F */
+/*EJ #00 00 00*/
+/*EJ #RJ VD AZ*/
+/*16 millones de codigos*/
+
+
+/* div {
+    background-color: #c8c8fa;
+}
+
+h2 {
+    color: #eba234;
+}
+
+img {
+    border-radius: 50%;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #eb4034;
+} */
+/* 
+div {
+    background-color: #0ff;
+}
+
+h2 {
+    color: #f00;
+}
+
+img {
+    border-radius: 50%;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #0f0
+} */
+
+/*RGB*/
+
+
+div {
+    background-color: rgba(165, 23, 23, 0.301);
+}
+
+/*ultimo numero es para la transparencia*/
+img {
+    border-radius: 50%;
+    border-width: 3px;
+    border-style: solid;
+    border-color: rgb(183, 0, 255)
+}
